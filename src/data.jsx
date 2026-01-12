@@ -59,3 +59,27 @@ export const projects = [
     text: 'Lorem ipsum dolor sit amet consectetur, adipisicing elit. Asperiores aperiam porro impedit tenetur quo hic omnis doloribus dolores enim deleniti.',
   }
 ];
+
+export const footerLinks = [
+  {
+    id: nanoid(),
+    title: 'Navigation',
+    baslik1: 'Home',
+    baslik2: 'Skills',
+    baslik3: 'Projects',
+  },
+  {
+    id: nanoid(),
+    title: 'Support',
+    baslik1: 'Documentation',
+    baslik2: 'Contact',
+    baslik3: 'FAQ',
+  },
+  {
+    id: nanoid(),
+    title: 'Social',
+    baslik1: 'GitHub',
+    baslik2: 'LinkedIn',
+    baslik3: 'Twitter',
+  },
+];
