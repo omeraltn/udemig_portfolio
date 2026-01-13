@@ -1,16 +1,32 @@
-# React + Vite
+# UdeMig Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Modern ve profesyonel bir kişisel portföy web sitesidir.
+Full-Stack Developer William ALFIE'nin projelerini, becerilerini ve iletişim bilgilerini sergilemektedir.
+Kullanıcılar, Hero bölümünden başlayarak hakkında bilgilerine, teknik yeteneklere ve tamamlanmış projelere kolayca ulaşabilir.
+Responsive tasarımıyla hem masaüstü hem de mobil cihazlarda kusursuz bir deneyim sunar.
+Sosyal medya entegrasyonu ile GitHub, LinkedIn ve Twitter profillerine doğrudan erişim imkanı sağlar.
 
-Currently, two official plugins are available:
+## Kullanılan Teknolojiler
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+React.js: Komponent tabanlı UI geliştirme ve state yönetimi.
+Tailwind CSS: Utility-first CSS framework ile hızlı ve modern stil tanımlamaları.
+Vite: Hızlı geliştirme ortamı ve build tool.
+React Icons: Sosyal medya ve UI ikonları (FaGithubSquare, FaLinkedin, TbWorldWww).
+ES6+ JavaScript: Modern JavaScript özellikleri ve array methods (map, destructuring).
+SVG Assets: Vektörel grafik kullanımı ile kaliteli görseller.
 
-## React Compiler
+ ## Kullanılan Yöntemler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Component-Based Architecture: Navbar, Hero, About, Skills, Projects ve Footer gibi yeniden kullanılabilir bileşenler.
+Props & Destructuring: Parent'tan child component'e veri aktarımı ve temiz kod yapısı.
+Data-Driven Rendering: Projeler ve beceriler data.js dosyasından dinamik olarak render edilir.
+Responsive Grid System: Tailwind'in grid sistemleriyle farklı ekran boyutlarına uyum (sm, md, lg, xl breakpoints).
+Hover Effects & Transitions: Kullanıcı etkileşimlerini zenginleştiren animasyonlar ve geçişler.
+Semantic HTML: Erişilebilirlik ve SEO dostu yapı.
 
-## Expanding the ESLint configuration
+# Ekran Görüntüsü
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![](../project/src/assets/screen.jpg)
+
+# GIF
+![](./src/assets/portfolio.gif)
