@@ -26,7 +26,7 @@ Semantic HTML: Erişilebilirlik ve SEO dostu yapı.
 
 # Ekran Görüntüsü
 
-![](../project/src/assets/screen.jpg)
+![](./src/assets/screen.jpg)
 
 # GIF
 ![](./src/assets/portfolio.gif)
