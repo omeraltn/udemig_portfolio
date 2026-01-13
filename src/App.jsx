@@ -12,14 +12,16 @@ function App() {
   const [count, setCount] = useState(0)
 
   return (
-    <>
+    <div className='overflow-y-hidden pb-0'>
+    <div className='min-h-screen flex flex-col'>    
     <Navbar/>
     <Hero/>
+    </div>
     <Skills/>
     <About />
     <Projects/>
     <Footer />
-    </>
+    </div>
   )
 }
 

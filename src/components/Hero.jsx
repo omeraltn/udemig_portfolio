@@ -4,8 +4,8 @@ import heroImg from '../assets/hero.svg'
 
 const Hero = () => {
   return (
-    <section className='bg-emerald-100 py-24 px-5'>
-        <div className='mx-auto max-w-7xl px-8 grid md:grid-cols-2 items-center gap-8  '>
+    <section className='bg-emerald-100 py-5 px-5 flex-1 border-t-8 grid place-items-center '>
+        <div className='mx-auto max-w-7xl px-8 grid md:grid-cols-2 items-center gap-8 my-auto border-b-4 '>
             <article>
                 <h1 className='text-7xl font-bold tracking-wide wrap-break-word '>I'am William ALFİE</h1>
                 <p className="mt-4 text-3xl text-slate-700 capitalize tracking-wide ">
